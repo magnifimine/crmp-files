@@ -12,8 +12,8 @@
     "https://github.com/magnifimine/crmp-files/releases/download/1.1/gamep.zip.004"
   ],
 
-  "manifest_url": "https://твой-домен/game/manifest.json",
-  "base_game_url": "https://твой-домен/game/",
+  "manifest_url": "http://185.47.142.36/gameinfo/manifest.json",
+  "base_game_url": "http://185.47.142.36/game/",
 
   "verify_whitelist": [
     "vvv.log",
