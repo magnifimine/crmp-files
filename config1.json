@@ -16,10 +16,11 @@
   "base_game_url": "http://185.47.142.36/game/",
 
   "verify_whitelist": [
-    "vvv.log",
-    "logs/",
+    "cef_client.log",
+    "BrusnikovkaClient.log",
     "cef/cache/",
-    "cef/Cache/",
-    "*.log"
+    "cef/cef.log",
+    "cef/user_data/",
+    "cef/locales/"
   ]
 }
