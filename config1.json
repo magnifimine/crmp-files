@@ -1,0 +1,25 @@
+{
+  "version": "1.3",
+  "launcher_active": true,
+  "maintenance_message": "Неожиданный переезд.",
+
+  "update_mode": 1,
+
+  "game_archive_parts": [
+    "https://github.com/magnifimine/crmp-files/releases/download/1.1/gamep.zip.001",
+    "https://github.com/magnifimine/crmp-files/releases/download/1.1/gamep.zip.002",
+    "https://github.com/magnifimine/crmp-files/releases/download/1.1/gamep.zip.003",
+    "https://github.com/magnifimine/crmp-files/releases/download/1.1/gamep.zip.004"
+  ],
+
+  "manifest_url": "https://твой-домен/game/manifest.json",
+  "base_game_url": "https://твой-домен/game/",
+
+  "verify_whitelist": [
+    "vvv.log",
+    "logs/",
+    "cef/cache/",
+    "cef/Cache/",
+    "*.log"
+  ]
+}
